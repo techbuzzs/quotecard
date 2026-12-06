@@ -1,0 +1,21 @@
+{
+  "id": "98",
+  "slug": "quotecard",
+  "name": "Book & Podcast Quote Card Studio",
+  "tagline": "Turn favorite book passages, podcast insights, and Kindle highlights into clean typographic share cards.",
+  "category": "lifestyle",
+  "status": "incubating",
+  "hosting": "github-pages",
+  "primaryUrl": "https://quotecard.004044.xyz",
+  "secondaryUrl": "https://quotecard.004044.xyz",
+  "related": [
+    "74",
+    "75",
+    "95"
+  ],
+  "tags": [
+    "web",
+    "pwa",
+    "android"
+  ]
+}

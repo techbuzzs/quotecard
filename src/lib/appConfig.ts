@@ -9,10 +9,11 @@ export const themes = {
 export type Theme = keyof typeof themes;
 
 export const APP_CONFIG = {
-  APP_ID: "starter",
-  APP_SLUG: "focus-planner",
-  APP_NAME: "Focus Planner",
-  APP_SHORT_NAME: "Focus",
-  APP_TAGLINE: "Plan your focus time and breaks in one place.",
-  DEFAULT_THEME: "paper-light" as Theme,
+  APP_ID: "98",
+  APP_SLUG: "quotecard",
+  APP_NAME: "Book & Podcast Quote Card Studio",
+  APP_SHORT_NAME: "QuoteCard",
+  APP_TAGLINE: "Turn favorite book passages, podcast insights, and Kindle highlights into clean typographic share cards.",
+  CATEGORY: "lifestyle",
+  DEFAULT_THEME: "editorial-warm" as Theme,
 };
